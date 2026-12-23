@@ -11,6 +11,7 @@ public class Player
     public int Gold { get; private set; }
     public Item Weapon { get; private set; }    // оружие в руках; null — оружия нет
     public Inventory Bag { get; }               // сумка с предметами
+    public int Kills { get; private set; }      // сколько монстров убил игрок
 
     public Player(int x, int y)
     {
@@ -55,6 +56,12 @@ public class Player
         Health += amount;
         if (Health > MaxHealth)
             Health = MaxHealth;
+    }
+
+    // Засчитывает игроку ещё одного убитого монстра.
+    public void AddKill()
+    {
+        Kills++;
     }
 
     public void AddGold(int amount)

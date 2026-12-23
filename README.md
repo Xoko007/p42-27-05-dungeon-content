@@ -150,7 +150,7 @@ y = 9   ##########
 |---|---|---|
 | 1. Тролль | Catalog.cs, Levels.cs | Catalog: метод Troll (18 HP, атака 5, броня 1, награда 12); Levels.CreateMonsters: тролль на (4, 5) |
 | 2. Большое зелье | Catalog.cs, Levels.cs | Catalog: метод BigPotion (лечит 15, цена 9); Levels.CreateGoods: товар номер 3 |
-| 3. Счётчик убитых монстров | | |
+| 3. Счётчик убитых монстров | Player.cs, Combat.cs, Renderer.cs | Player: свойство Kills и метод AddKill; Combat.PlayerAttacks вызывает AddKill; Renderer.Status: «Убито N» |
 
 ## Как выполнить
 
